@@ -1,0 +1,8 @@
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+node_modules/
+.DS_Store
+Thumbs.db
